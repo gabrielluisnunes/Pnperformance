@@ -37,9 +37,9 @@ const Footer = () => {
                 {}
                 <p className="mb-0">&copy; {new Date().getFullYear()} PN Performance Mídia. Todos os direitos reservados.</p>
                 <small className="d-block mt-1">
-                    CNPJ: 00.000.000/0001-00 | 
+                    Desenvolvido por Gabriel Luis Parede Nunes
                     <Link href="#" className="text-white-50 text-decoration-none" style={{ marginLeft: '5px' }}>
-                        Política de Privacidade
+                        
                     </Link>
                 </small>
             </div>

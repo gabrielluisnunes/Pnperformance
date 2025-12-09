@@ -221,7 +221,7 @@ export default function Home() {
         });
 
         return () => {
-             observer.disconnect();
+              observer.disconnect();
         };
 
     }, [initializeSwipers]);
@@ -241,7 +241,7 @@ export default function Home() {
             `Olá, PN Performance!\n\nMeu nome é ${nome} da empresa ${empresa}.\nMeu WhatsApp é ${whatsapp}.\n\nGostaria de solicitar o Diagnóstico Gratuito.`
         );
 
-        const whatsappUrl = `https://wa.me/${5545991272492}?text=${message}`;
+        const whatsappUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${message}`;
         
         window.open(whatsappUrl, '_blank');
         
@@ -259,6 +259,18 @@ export default function Home() {
 
     return (
         <main>
+            <style jsx global>{`
+        
+                html, body {
+                    overflow-x: hidden;
+                }
+                main {
+                    overflow-x: hidden;
+                }
+                .img-fluid[alt^="Cliente"] {
+                    max-height: 80px !important;
+                }
+            `}</style>
             
             <section 
                 id="home"
@@ -294,7 +306,7 @@ export default function Home() {
                                     src={logo.src} 
                                     alt={logo.alt} 
                                     className="img-fluid" 
-                                    style={{ maxHeight: '60px' }} 
+                                    style={{ maxHeight: '80px' }} 
                                 />
                             </Col>
                         ))}
@@ -312,7 +324,7 @@ export default function Home() {
                                             src={logo.src} 
                                             alt={logo.alt} 
                                             className="img-fluid" 
-                                            style={{ maxHeight: '60px' }} 
+                                            style={{ maxHeight: '80px' }} 
                                         />
                                     </div>
                                 ))}
